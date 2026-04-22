@@ -1,4 +1,4 @@
-# ⛽ Irish Fuel Stations Finder App
+# ⛽ Fuel Stations in Ireland Finder App
 
 ## 📌 Overview
 

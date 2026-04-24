@@ -32,7 +32,7 @@ Below the toolbar you will find two ways to find stations:
 - **Select County** — pick one or more counties from a dropdown list
 - **Radius slider + Near Me** — find stations around your current GPS position
 
-No stations are loaded until you use one of these controls.
+No stations are loaded until you use one of these controls on the very first app run. If you chose any counties on app previous run, then they will be loaded and according stations will be shown.
 
 ---
 

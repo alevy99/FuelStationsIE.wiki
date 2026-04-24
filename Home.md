@@ -136,7 +136,7 @@ Tap **+ Update** on any station card in the list, or tap **+ Update** in the too
 
 The **Report Station Status** screen opens. The station name is shown in the toolbar so you always know which station you are reporting for.
 
-<img alt="Report page src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/report.png" height="600">
+<img alt="Report page" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/report.png" height="600">
 
 All fields are optional — fill in whatever you know and leave the rest blank.
 
@@ -180,7 +180,7 @@ Tap the orange **Submit Report** button at the bottom of the screen. The report 
 
 Tap the **ⓘ** icon in the top-right corner of the Home screen to open the **About** page.
 
-<img alt="About page src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/about.png" height="600">
+<img alt="About page" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/about.png" height="600">
 
 This page explains what the app does, how it works, and lists a contact email address for bug reports or suggestions. It also notes that station location data is provided by OpenStreetMap contributors.
 

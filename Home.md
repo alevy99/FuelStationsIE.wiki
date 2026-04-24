@@ -22,8 +22,7 @@
 
 When you open the app, the **Home** screen is shown.
 
-<!-- Screenshot: home screen with county selector and radius slider -->
-![Home Screen](img/home_empty.png)
+<img alt="Empty Home Screen" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/home_empty.png" height="600">
 
 
 At the top right there is an **ⓘ** button that opens the [About](#about) page.
@@ -41,8 +40,7 @@ No stations are loaded until you use one of these controls.
 
 Tap the **Select County** field. A popover appears listing all 26 counties of Ireland in alphabetical order.
 
-<!-- Screenshot: county selector popover open -->
-![County Selector](screenshots/county_selector.png)
+<img alt="County Selector" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/county_selector.png" height="600">
 
 Tap as many counties as you like — selected counties are highlighted with a checkmark. Tap outside the popover (or press **Done**) to confirm. The app immediately fetches stations for your selection and saves it, so next time you open the app your counties are restored automatically.
 
@@ -54,8 +52,7 @@ Tap as many counties as you like — selected counties are highlighted with a ch
 
 Use the **Radius** slider to set how far from your location to search (1–50 km), then tap **Near Me**.
 
-<!-- Screenshot: radius slider and Near Me button -->
-![Near Me](screenshots/near_me.png)
+<img alt="Near Me button and radius selector" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/nearMe.png" height="600">
 
 The app will request permission to access your GPS location (if not already granted), then load all stations within the selected radius.
 
@@ -67,8 +64,7 @@ The app will request permission to access your GPS location (if not already gran
 
 After loading, matched stations appear as cards in the list.
 
-<!-- Screenshot: station list with several cards, some with prices -->
-![Station List](screenshots/station_list.png)
+<img alt="Stations list" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/home.png" height="600">
 
 Each card shows:
 
@@ -92,8 +88,7 @@ Tap anywhere on the card (except **+ Update**) to open the [Station Detail](#sta
 
 Tapping a station card opens the **Station Detail** page.
 
-<!-- Screenshot: station detail page with prices block and info rows -->
-![Station Detail](screenshots/station_detail.png)
+<img alt="Station detail" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/details.png" height="600">
 
 At the top you see:
 
@@ -139,8 +134,7 @@ Tap **+ Update** on any station card in the list, or tap **+ Update** in the too
 
 The **Report Station Status** screen opens. The station name is shown in the toolbar so you always know which station you are reporting for.
 
-<!-- Screenshot: report page -->
-![Report Station Status](screenshots/report_page.png)
+<img alt="Report page src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/report.png" height="600">
 
 All fields are optional — fill in whatever you know and leave the rest blank.
 
@@ -184,8 +178,7 @@ Tap the orange **Submit Report** button at the bottom of the screen. The report 
 
 Tap the **ⓘ** icon in the top-right corner of the Home screen to open the **About** page.
 
-<!-- Screenshot: about page -->
-![About](screenshots/about.png)
+<img alt="About page src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/about.png" height="600">
 
 This page explains what the app does, how it works, and lists a contact email address for bug reports or suggestions. It also notes that station location data is provided by OpenStreetMap contributors.
 

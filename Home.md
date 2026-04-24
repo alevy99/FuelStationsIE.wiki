@@ -32,7 +32,9 @@ Below the toolbar you will find two ways to find stations:
 - **Select County** — pick one or more counties from a dropdown list
 - **Radius slider + Near Me** — find stations around your current GPS position
 
-No stations are loaded until you use one of these controls on the very first app run. If you chose any counties on app previous run, then they will be loaded and according stations will be shown.
+No stations are loaded until you use one of these controls on the very first app run. 
+
+If you chose any counties on app previous run, then they will be loaded and according stations will be shown.
 
 ---
 
@@ -52,7 +54,7 @@ Tap as many counties as you like — selected counties are highlighted with a ch
 
 Use the **Radius** slider to set how far from your location to search (1–50 km), then tap **Near Me**.
 
-<img alt="Near Me button and radius selector" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/nearMe.png" height="600">
+<img alt="Near Me button and radius selector" src="https://github.com/alevy99/FuelStationsIE/blob/03654493392bfca0ed7c9a9b07fb82d6ac77f88e/img/nearMe.png">
 
 The app will request permission to access your GPS location (if not already granted), then load all stations within the selected radius.
 
